@@ -1,0 +1,3 @@
+Para deshabitar la edición manual del campo de texto donde se ingresa la hora y/o fecha con este plugin, hay que buscar en el archivo .js del plugin (jquery.datetimepicker.full.js por ejemplo) las lineas que contengan "readonly". 
+
+Estas líneas hacen que cuando se coloque el atributo readonly="readonly" en el componente del formulario, deje de funcionar el plugin. Al comentar o eliminar estas líneas, se evita este comportamiento, y se permite editar la fecha y/o hora desde el plugin, pero no de forma manual en el campo de texto del formulario.
